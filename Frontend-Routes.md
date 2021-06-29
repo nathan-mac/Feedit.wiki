@@ -2,9 +2,9 @@
 
 * Home page: `/`
 
-* Subfeedit page: `/(subfeedit)`
+* Subfeedit page: `/:subfeedit`
 
-* Post page: `/(subfeedit)/(postId)`
+* Post page: `/:subfeedit/:postId`
 
 * Login page: `/login`
     * Redirects to home (/) upon successful login.
