@@ -15,6 +15,7 @@
 * The home feed will be posts from all the categories the logged in user is subscribed to.
     * For a not logged in user, see posts from all categories.
 * A category specific feed will show posts from that category only.
+* Posts should be organized by most recent.
 
 
 ## 4. Search
