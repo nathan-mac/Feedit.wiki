@@ -26,6 +26,8 @@ When I'm on the `/(subfeedit)` page:
 When I'm on the `/(subfeedit)/(postId)` page:
 * I should be able to view the content of the post.
 * As a logged in user
+    * If I own the post
+        * I should be able to edit or delete my post
     * I should be able to make comments on the post.
         * I should be able to edit or delete my own comments later.
     * I should be able to upvote or downvote the post.
