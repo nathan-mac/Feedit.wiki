@@ -23,7 +23,7 @@ When I'm on the `/(subfeedit)` page:
 
 ## 3. Posts
 
-When I'm on the `/(subfeedit)/(post Id)` page:
+When I'm on the `/(subfeedit)/(postId)` page:
 * I should be able to view the content of the post.
 * As a logged in user
     * I should be able to make comments on the post.
