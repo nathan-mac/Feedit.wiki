@@ -1,6 +1,8 @@
 ## 1. Posts
 
 * Posts can be made by logged in users.
+    * They can be edited by the user who created them.
+    * They can be deleted by the user who created them.
 * Posts can be viewed by both logged in and not logged in users.
 * Posts have categories, or subfeedits.
 
